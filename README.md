@@ -1,1 +1,1 @@
-# summer_school
+# IoT_summer_school
